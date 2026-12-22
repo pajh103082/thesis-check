@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>論文交件檢查 Thesis Check</title>
+<meta name="description" content="交論文前，檢查 Word 檔的圖表、公式編號和參考文獻，檔案不會上傳。Check figure, table, equation and reference numbering in a Word thesis, without uploading it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <button id="lang" type="button">English</button>
+    <h1 id="title">論文交件檢查</h1>
+    <p class="lead" data-t="lead"></p>
+  </header>
+
+  <label class="drop" id="drop">
+    <input type="file" id="file" accept=".docx">
+    <strong data-t="drop"></strong>
+    <span data-t="safe"></span>
+  </label>
+
+  <p id="status" role="status"></p>
+  <section id="result" hidden>
+    <div class="sum">
+      <h2 id="headline" tabindex="-1"></h2>
+      <p id="stats"></p>
+      <button id="copy" type="button" data-t="copy"></button>
+    </div>
+    <div id="lists"></div>
+  </section>
+
+  <section class="about">
+    <h2 data-t="aboutTitle"></h2>
+    <p data-t="about1"></p>
+    <p data-t="about2"></p>
+    <p data-t="about3"></p>
+    <h2 data-t="limitTitle"></h2>
+    <p data-t="limit"></p>
+  </section>
+  <footer id="foot"></footer>
+</main>
+<script src="checker.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
